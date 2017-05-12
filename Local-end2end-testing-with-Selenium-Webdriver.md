@@ -6,6 +6,6 @@
    
    `echo export PATH="{THAT DIRECTORY}/bin:$PATH" >> ~/.bash_profile`
 4. Restart your terminal
-5. Use "node test/e2etest1.js"
+5. Use "npm test"
 
 
