@@ -1,19 +1,19 @@
 # E2E Testing Tutorial
 ## FAQ
 What is WebDriver?
-- WebDriver is an API through which you can automate broswer actions
+- WebDriver is an API through which you can automate broswer actions.
 
 What is Selenium?
-- Selenium is a server that be hosted through which WebDriver can manipulate a hosted broswer
+- Selenium is a server that be hosted through which WebDriver can manipulate a hosted broswer.
 
 Do I need to install WebDriver?
-- Yes, but it's included in the package.json so you just need to use the command "npm i"
+- Yes, but it's included in the package.json so you just need to use the command "npm i".
 
 Do I need to install Selenium?
-- No, we don't need to install Selenium because we are using SauceLabs as our cloud testing service (they host Selenium for us)
+- No, we don't need to install Selenium because we are using SauceLabs as our cloud testing service (they host Selenium for us).
 
 What do I need to do to get E2E testing working?
-- You just need to modify your PATH variable so our test script can call the ChromeWebDriver included in the repo. This is detailed below
+- You just need to modify your PATH variable so our test script can call the ChromeWebDriver included in the repo. This is detailed below.
 
 ## How to modify PATH variable to setup local E2E testing:
 
