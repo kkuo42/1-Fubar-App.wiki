@@ -15,7 +15,7 @@ Do I need to install Selenium?
 What do I need to do to get E2E testing working?
 - You just need to modify your PATH variable so our test script can call the ChromeWebDriver included in the repo. This is detailed below
 
-## How to setup Selenium Webdriver with Chrome:
+## How to modify PATH variable to setup local E2E testing:
 
 1. Pull and npm install the latest change.
 2. Use "pwd" to find the current path of the git directory, THAT DIRECTORY.
